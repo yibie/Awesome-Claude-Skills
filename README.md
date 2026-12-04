@@ -38,6 +38,7 @@
 * [wrtnlabs/agentica](https://github.com/wrtnlabs/agentica): A TypeScript framework for AI function-calling, with compiler-enhanced skills.
 * [GBSOSS/-mcp-to-skill-converter](https://github.com/GBSOSS/-mcp-to-skill-converter): A tool for converting MCP servers into Claude Skills.
 * [intellectronica/skillz](https://github.com/intellectronica/skillz): An MCP server for loading skills, compatible with non-Claude clients.
+* [klingai-tech/claude-plugin](https://github.com/klingai-tech/claude-plugin): Official Kling AI (Global) Claude skills and remote OAuth 2.1 MCP connector for 1080p video, image, Motion Control, and multi-shot storyboard generation.
 
 ---
 
