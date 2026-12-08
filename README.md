@@ -48,6 +48,7 @@
 * [PleasePrompto/notebooklm-skill](https://github.com/PleasePrompto/notebooklm-skill): A skill that connects Claude Code directly with Google NotebookLM notebooks.
 * [adrianpuiu/claude-skills-marketplace](https://github.com/adrianpuiu/claude-skills-marketplace): A skill that makes Claude act as a project architect to generate planning documents.
 * [skills-directory/skill-codex](https://github.com/skills-directory/skill-codex): Claude Code skills that delegate prompts to OpenAI Codex.
+* [humanpen/humanpen-skill](https://github.com/humanpen/humanpen-skill): Rewrites whole DOCX/PPTX documents in place in the original language across 35 languages including Arabic (native rewrite, not MT); site https://humanpen.net/?utm_source=github_awesome&utm_medium=skill&utm_campaign=Awesome-Claude-Skills .
 
 ---
 
