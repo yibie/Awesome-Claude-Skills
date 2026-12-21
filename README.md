@@ -3,6 +3,8 @@
 ## AI Partner
 * [eze/ai-parter-chat](https://github.com/eze-is/ai-partner-chat): AI Partner Chat provides a personalized, context-aware conversational experience by integrating user profiles, AI profiles, and vectorized personal notes. 
 
+
+* [Lynote AI Study Agent](https://github.com/lynote-ai/ai-study-agent/tree/main/skills/ai-tutor): Source-grounded tutoring and study planning with a Python permission registry and hints before answers.
 ## Foundational / Core Skill Libraries
 
 * [obra/superpowers](https://github.com/obra/superpowers): A comprehensive library of proven techniques, patterns, and workflows for AI coding assistants.
